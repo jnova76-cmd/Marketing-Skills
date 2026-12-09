@@ -2,7 +2,7 @@
 
 **For:** Local service pros (landscapers, plumbers, HVAC, movers, cleaners, etc.) in Hauzly's service ZIPs
 **Goal:** Pro signs up at hauzly.com/partners/local-pros
-**Built from:** the Local Pro sign-up flow and the quote-request email (Oct–Nov 2026). Items marked [CONFIRM] couldn't be verified — the partner page was unreachable from this session.
+**Built from:** the Local Pro sign-up flow and the quote-request email (Oct–Nov 2026).
 
 ---
 
@@ -19,7 +19,7 @@ Hi [First name],
 
 I'm Josh, co-founder of Hauzly, an AI house manager for homeowners here in [Town]. People use it to track their appliances, maintenance and service history. When something needs doing, they ask for a quote right from the app.
 
-We're picking a few trusted local pros to get those requests. I'd like [Business name] to be our [service] pro in [ZIP].
+We're inviting a small group of trusted local pros to get those requests, and I'd like [Business name] to be one of them.
 
 **What you get:**
 - **Jobs with the details already filled in.** Each request tells you the job, how often it's needed, how urgent it is, and what you need to know about the property (lot size, slope, pool, deck) before you call.
@@ -27,7 +27,7 @@ We're picking a few trusted local pros to get those requests. I'd like [Business
 - **Only nearby jobs.** You pick the ZIP codes you serve.
 - **Free to join. No per-lead fees, ever.**
 
-We're just getting started, so I won't promise you a flood of jobs. What I can promise is that [service] requests from homeowners in your ZIP codes go to you, and that you'll be in early, before your competitors are.
+We're just getting started, so I won't promise you a flood of jobs. What I can promise: you'll be one of a few pros who see every [service] request in your ZIP codes, and you'll be in before most of your competitors.
 
 Takes about 2 minutes: **[Join as a Hauzly local pro →](https://hauzly.com/partners/local-pros)**
 
@@ -40,8 +40,9 @@ Co-founder, Hauzly
 ---
 
 ## Before you send
-- **[CONFIRM] "Requests go to you."** Do you send each request to one pro, or to several in the same ZIP? If several, change that line to "you'll be one of a few pros who see them." An exclusivity promise you break costs you the pro.
+- **Requests go to several pros per ZIP.** Never imply exclusivity in follow-ups or calls. Pros who reply fastest win the job, so tell them that once they've joined, not in the pitch.
+- **"A few pros" is a promise too.** Cap pros per service per ZIP (e.g. 3–5) or drop the word "few."
 - **Volume:** don't quote homeowner counts until they're real and worth quoting.
 - **Send from josh@hauzly.com, not Gmail.** Pros trust a business domain.
 - **Personalize the first line** (their reviews, a truck you saw, a neighbor's referral). Pros ignore mass email.
-- **Follow up once, 4 days later:** "Still have a [service] spot open in [ZIP]. Want it?"
+- **Follow up once, 4 days later:** "We're still adding [service] pros in [ZIP]. Want in?"
