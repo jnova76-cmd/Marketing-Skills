@@ -9,9 +9,9 @@
 **Subject line options**
 1. Homeowners in [Town] asking for [service] quotes
 2. Jobs that show up with the details already filled in
-3. A new way [Town] homeowners find their [trade]
+3. Free [service] jobs in [ZIP], no per-lead fees
 
-**Preview text:** Free to join. Real jobs from homeowners near you, with the details already filled in. [CONFIRM free]
+**Preview text:** Free to join, no per-lead fees. Real jobs from homeowners near you, with the details already filled in.
 
 ---
 
@@ -25,7 +25,7 @@ We're picking a few trusted local pros to get those requests. I'd like [Business
 - **Jobs with the details already filled in.** Each request tells you the job, how often it's needed, how urgent it is, and what you need to know about the property (lot size, slope, pool, deck) before you call.
 - **Just hit reply.** Answer the homeowner straight from your email. There's no new app to learn.
 - **Only nearby jobs.** You pick the ZIP codes you serve.
-- **[CONFIRM] Free to join, no per-lead fees.**
+- **Free to join. No per-lead fees, ever.**
 
 We're just getting started, so I won't promise you a flood of jobs. What I can promise is that [service] requests from homeowners in your ZIP codes go to you, and that you'll be in early, before your competitors are.
 
@@ -40,7 +40,6 @@ Co-founder, Hauzly
 ---
 
 ## Before you send
-- **[CONFIRM] "Free, no per-lead fees."** It's the strongest line in the email, because pros are sick of paying Angi and Thumbtack for every lead. If it's not true, delete it. Don't soften it.
 - **[CONFIRM] "Requests go to you."** Do you send each request to one pro, or to several in the same ZIP? If several, change that line to "you'll be one of a few pros who see them." An exclusivity promise you break costs you the pro.
 - **Volume:** don't quote homeowner counts until they're real and worth quoting.
 - **Send from josh@hauzly.com, not Gmail.** Pros trust a business domain.
