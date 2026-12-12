@@ -8,7 +8,7 @@
 - **Core idea / hook:** "What if your home had a memory?"
 - **How it works (no manual entry):** Forward an invoice, snap a photo, or just tell it what happened — it logs it and remembers it. Setup = upload a utility bill or give your address.
 - **Higher tiers:** Hauzly Home and up emails providers on your behalf and syncs to Google Calendar/Tasks. Family plan = multiple homes. Plans: Starter, Home, Family.
-- **Brand assets:** See the Brand Guidelines v1.0 (May 2026) and `brand/assets/`. Two marks: the wordmark (primary) and the speech-bubble house icon (avatars, favicons, compact spaces). **Never use them together.**
+- **Brand assets:** See the Brand Guidelines v1.0 (May 2026) and `brand/assets/`. Use the **speech-bubble house icon** (Forest Green or Near-Black). The wordmark files in the May 2026 brand kit (v2) are wrong. Don't use them until the founders supply a corrected version.
 - **Tagline:** "The Home for Your House." Emotional payoff: "So your house always feels like home."
 - **Colors:** Cream #F0EBE0 (default background), Near-Black #1C1C1C, Forest Green #3D5C2E (brand), Warm Orange #D4793A (accent/CTAs only, never a background), Soft Green #E8EDDF, Light Sage #C5D1B0, Deep Ink #1B2A41.
 - **Type:** Abhaya Libre (headlines), DM Sans (body).
