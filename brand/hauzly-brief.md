@@ -8,7 +8,12 @@
 - **Core idea / hook:** "What if your home had a memory?"
 - **How it works (no manual entry):** Forward an invoice, snap a photo, or just tell it what happened — it logs it and remembers it. Setup = upload a utility bill or give your address.
 - **Higher tiers:** Hauzly Home and up emails providers on your behalf and syncs to Google Calendar/Tasks. Family plan = multiple homes. Plans: Starter, Home, Family.
-- **Brand assets:** Name HAUZLY; orange house-face mascot (built into the "u" of the wordmark).
+- **Brand assets:** See the Brand Guidelines v1.0 (May 2026) and `brand/assets/`. Two marks: the wordmark (primary) and the speech-bubble house icon (avatars, favicons, compact spaces). **Never use them together.**
+- **Tagline:** "The Home for Your House." Emotional payoff: "So your house always feels like home."
+- **Colors:** Cream #F0EBE0 (default background), Near-Black #1C1C1C, Forest Green #3D5C2E (brand), Warm Orange #D4793A (accent/CTAs only, never a background), Soft Green #E8EDDF, Light Sage #C5D1B0, Deep Ink #1B2A41.
+- **Type:** Abhaya Libre (headlines), DM Sans (body).
+- **Brand-kit CTA:** "Create your free account". No download required.
+- **Competitive framing:** The competitor is "no system at all", not other apps.
 - **The "aha" moment in the app:** TODO (guess: asking "when was the furnace last serviced?" and getting the answer with the invoice attached — confirm)
 - **Platform:** Web app at hauzly.com — no App Store / Google Play. Users "Add to Home Screen" after sign-up.
 
